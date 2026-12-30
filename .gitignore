@@ -1,0 +1,19 @@
+.venv/
+.env
+.data/
+data/raw/
+__pycache__/
+*.pyc
+.pytest_cache/
+artifacts/
+data/media/
+LITERATUR.md
+literatur.bib
+
+# Local descriptions, not needed to run the code
+.agents/
+CODEBUCH.md
+METHODIK_UND_ARBEITSPLAN.md
+PROJEKTBESCHREIBUNG.md
+Thesis_guidelines.txt
+lexicons/README_METHODOLOGY.md
